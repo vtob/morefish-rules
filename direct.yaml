@@ -1,0 +1,49 @@
+# 这份文件用于将无需代理的域名设置为直连
+# Mihomo domain 规则集，仅匹配列出的完整主机名
+payload:
+  # Altium
+  - cdn-shared.altium.com           # 为 Altium Designer 的内嵌网页分发字体、样式表和 JavaScript
+  - dams.altium.com                 # Altium 数字资产管理服务，供设计软件访问产品配套资源
+  - go.altium.com                   # Altium 活动和推广页面，例如线上活动的报名页
+  - www.altium.com                  # Altium 官网，提供 PCB 设计软件的产品介绍、文档和下载入口
+
+  # Grammarly
+  - capi.grammarly.com              # Grammarly 实时文本检查接口，供客户端获取写作修改建议
+  - config.extension.grammarly.com  # 向 Grammarly 浏览器扩展下发运行配置和网站适配规则
+  - f-log-extension.grammarly.io    # Grammarly 浏览器扩展的服务端点，可能用于上报扩展运行日志
+  - f-log-inkwell.grammarly.io      # 接收 Grammarly 的 Inkwell 组件批量上报的运行日志
+  - gateway.grammarly.com           # Grammarly 客户端的请求网关，供浏览器扩展提交使用事件
+  - in.grammarly.com                # 接收 Grammarly 客户端上报的产品使用事件
+  - inkwell.femetrics.grammarly.io  # Grammarly 的 Inkwell 组件使用此端点，可能用于上报前端运行指标
+
+  # invoicing.co
+  - invoicing.co                    # Invoice Ninja 在线开票平台，用于管理客户、发票和收款
+  - preview.invoicing.co            # Invoice Ninja 的网页入口，访问首页会跳转到 invoicing.co
+
+  # LaunchDarkly
+  - clientstream.launchdarkly.com   # 向客户端实时推送功能开关的变更通知
+  - events.launchdarkly.com         # 接收 SDK 上报的功能开关使用情况和自定义事件
+
+  # Optimizely
+  - cdn.optimizely.com              # 向网站分发 Optimizely A/B 测试脚本和实验配置
+  - logx.optimizely.com             # 接收 Optimizely 的实验事件，用于统计访问者参与和转化情况
+
+  # 其他独立主机
+  - alerts.home-assistant.io        # 发布 Home Assistant 集成的故障和兼容性公告，供「修复」面板显示
+  - api-glb.timekettle.co           # 时空壶（Timekettle）翻译产品的服务接口，具体功能未核实
+  - api-production.8-lives-cat.io   # RevenueCat 应用内购与订阅服务的备用 API，供 SDK 在主服务异常时使用
+  - apis.mindlinker.com             # 迈聆（MindLinker）远程会议与协作服务的 API，具体功能未核实
+  - cdn.woccloud.org                # WocCloud 网络加速服务的入口，访问首页会跳转到官网 woccloud.net
+  - client.relay.crisp.chat         # Crisp 网页客服聊天框通过 WebSocket 收发实时消息
+  - dlabel.ctaiot.com               # DLabel 云标签软件的服务主机，产品用于编辑和打印标签，接口功能未核实
+  - dugwd.cc                        # 用途未核实，尚未确认对应的产品或服务
+  - featureassets.org               # Statsig SDK 从此获取功能开关和实验配置
+  - icopy-x.com                     # iCopy-X 产品官网，介绍用于读取和复制 RFID 卡的设备
+  - kuniharu.co                     # Kuniharu 日本网店，销售电动越野摩托车、电助力车和配件
+  - neuron.jumpdesktop.com          # Jump Desktop 客户端和 Connect 主机接入远程桌面云服务的连接端点
+  - obsproject.com                  # OBS Studio 官网，提供录屏和直播软件的下载、文档与支持
+  - prodregistryv2.org              # 接收 Statsig SDK 上报的事件日志，用于功能和实验分析
+  - releases.obsidian.md            # Obsidian 客户端检查抢先体验版更新时使用的发布服务器
+  - typeless-static.com             # 分发 Typeless 语音输入产品的静态资源，如官网图标和图片
+  - ufo.zkclouds.com                # 熵基科技关联域名，该主机的具体业务用途未核实
+  - ws.tutti.sh                     # Tutti 移动远程连接使用的 WebSocket 服务，用于接收实时连接事件

@@ -39,6 +39,7 @@ payload:
   - dugwd.cc                        # 用途未核实，尚未确认对应的产品或服务
   - featureassets.org               # Statsig SDK 从此获取功能开关和实验配置
   - icopy-x.com                     # iCopy-X 产品官网，介绍用于读取和复制 RFID 卡的设备
+  - imap.gmail.com                  # Gmail 的 IMAP 收件服务器，供邮件客户端同步邮箱
   - kuniharu.co                     # Kuniharu 日本网店，销售电动越野摩托车、电助力车和配件
   - neuron.jumpdesktop.com          # Jump Desktop 客户端和 Connect 主机接入远程桌面云服务的连接端点
   - obsproject.com                  # OBS Studio 官网，提供录屏和直播软件的下载、文档与支持

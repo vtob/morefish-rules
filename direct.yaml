@@ -45,6 +45,7 @@ payload:
   - obsproject.com                  # OBS Studio 官网，提供录屏和直播软件的下载、文档与支持
   - prodregistryv2.org              # 接收 Statsig SDK 上报的事件日志，用于功能和实验分析
   - releases.obsidian.md            # Obsidian 客户端检查抢先体验版更新时使用的发布服务器
+  - smtp.gmail.com                  # Gmail 的 SMTP 发件服务器，供邮件客户端发送邮件
   - typeless-static.com             # 分发 Typeless 语音输入产品的静态资源，如官网图标和图片
   - ufo.zkclouds.com                # 熵基科技关联域名，该主机的具体业务用途未核实
   - ws.tutti.sh                     # Tutti 移动远程连接使用的 WebSocket 服务，用于接收实时连接事件
